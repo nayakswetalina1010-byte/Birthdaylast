@@ -1,0 +1,130 @@
+<!DOCTYPE html>  <html lang="en">  <head>  <meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>Happy Birthday Som ❤️</title>  <link rel="stylesheet" href="style.css">  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">  </head>  <body>  <!-- INTRO -->  <section id="intro" class="screen">  <h1>Happy Birthday</h1>  
+
+<h2>Som ❤️</h2>
+
+</section>  <!-- PASSWORD -->  <section id="passwordScreen" class="screen hidden">  <div class="card">  
+
+    <h3>🎂 Reserved for the Birthday Boy</h3>  
+
+    <h1>Dear Birthday Boy...</h1>  
+
+    <p>  
+
+        Someone has been planning this surprise  
+        just for you.  
+
+        <br><br>  
+
+        Enter the secret password  
+        to begin your birthday adventure.  
+
+    </p>  
+
+    <input  
+    type="password"  
+    id="password"  
+    placeholder="Enter Password">  
+
+    <button onclick="checkPassword()">  
+
+        Unlock  
+
+    </button>  
+
+    <p id="message"></p>  
+
+</div>
+
+</section>  <!-- BALLOON SCREEN -->  <section id="balloonScreen" class="screen hidden">  <h1>The First Surprise</h1>  
+
+<h2>Pop The Lucky Balloon</h2>  
+
+<p>  
+
+    Only one balloon  
+    hides your next surprise.  
+
+</p>  
+
+<div id="balloons">  
+
+    <div class="balloon wrong">🎈</div>  
+
+    <div class="balloon wrong">🎈</div>  
+
+    <div class="balloon correct">🎈</div>  
+
+    <div class="balloon wrong">🎈</div>  
+
+    <div class="balloon wrong">🎈</div>  
+
+    <div class="balloon wrong">🎈</div>  
+
+</div>  
+
+<p id="balloonMessage"></p>
+
+</section>  <section id="transitionScreen" class="screen hidden">  <h1>Every surprise...</h1>  
+
+<h2>leads to another.</h2>  
+
+<button id="continueBtn">  
+
+    Continue ❤️  
+
+</button>
+
+</section>  
+<!-- LETTER SCREEN -->  <section id="letterScreen" class="screen hidden">  <h1>A Letter For You ❤️</h1>  
+
+<button id="openLetter">  
+    💌 Open Your Letter  
+</button>  
+
+<div class="letterCard hidden" id="letterCard">  
+
+<div id="letterText">
+
+<p><strong>Happy Birthday Som ❤️</strong></p>
+<p>Today is all about you. So I wanted to gift you something in your style.
+
+Since you do build things with code, I thought... why not make your birthday wish with code too?
+
+So I created this little birthday surprise just for you. It may not be perfect. As you know, I don't know much about coding. I only studied a little bit of HTML and Java in school.But every screen, every click and every surprise was made with your image in my mind and your love in my heart. I hope it makes you smile. 
+
+Thank you for always being there, for making my days brighter and for being such an important part of my life.</p>
+<p>On your special day, I wish you endless happiness, good health, success and the strength to achieve every dream you're working so hard for.</p>
+<p>Happy Birthday once again, my Gelhu.
+With all my love,<br><strong>Yours Khusi ❤️</strong></p>
+   </div>
+</div>
+
+<button id="nextFromLetter" class="hidden">  
+    One Last Surprise ✨  
+</button>
+
+</section>  
+<!-- CAKE SCREEN -->
+
+<section id="cakeScreen" class="screen hidden">
+
+    <h1>🎂 Happy Birthday, Som ❤️</h1>
+
+    <p>Make a wish...</p>
+
+    <div id="cake" style="font-size:120px;">
+        🎂
+    </div>
+
+    <button id="blowCandles">
+        Blow the Candles 🕯️
+    </button>
+
+    <p id="cakeMessage"></p>
+
+</section>
+<audio id="birthdayMusic">
+    <source src="Birthday.m4a" type="audio/mp4">
+</audio>
+<script src="script.js"></script>  </body>  </html>v
